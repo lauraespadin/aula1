@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+    color: rgb(69, 0, 0);
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+    
+}
+
+.cabecalho{
+    background-color: rgb(220, 99, 185);
+    text-align: center;
+    padding: 20px 0 0;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    background-color: rgb(237, 174, 235);
+    padding: 5px;
+}
+
+.cabecalho-menu-img{
+    width: 170px;
+}
+
+.menu{
+    margin: auto;
+}
+
+.menu a{
+    padding: 30px;
+    text-decoration: none;
+    color: rgb(69, 0, 0);
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: rgba(220, 99, 186, 0.388);
+    border-radius: 80px;
+    transition: 350ms ease;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px;
+}
+
+.container-secoes{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.subtitulo{
+    color: rgb(220, 99, 185);
+    font-size: 23px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    accent-color: rgba(220, 99, 186, 0.388);
+}
+
+input[type="text"], input[type="password"], input[type="date"], input[type="email"]{
+    width: 100%;
+    padding: 9px;
+    border: solid 2px rgba(220, 99, 186, 0.388);
+    border-radius: 7px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color: rgb(237, 174, 235);
+}
+
+.menu-suspenso{
+    cursor: pointer;
+    width: 10%;
+    height: 15px;
+    background-color: rgb(237, 174, 235);
+    color: rgb(69, 0, 0);
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+
+.figure-img{
+    width: 190px;
+}
+
+.rodape{
+    background-color: rgba(220, 99, 186, 0.388) ;
+    color: rgb(220, 99, 185);
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-link{
+    color: rgb(69, 0, 0) ;
+    text-decoration: none;
+}
+
+.footer-link:hover{
+    text-decoration: underline;
+}

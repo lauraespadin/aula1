@@ -1,0 +1,25 @@
+@import url('style.css');
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    border-color:rgb(237, 174, 235);
+}
+
+thead{
+    background-color:rgb(220, 99, 185);
+    color:rgb(69, 0, 0) ;
+}
+
+td{
+    color:rgb(69, 0, 0) ;
+    text-align: center;
+    padding: 15px;
+}
+
+tfoot td{
+    background-color:rgb(220, 99, 185);
+    color: rgb(69, 0, 0);
+    font-weight: 900;
+    
+}
